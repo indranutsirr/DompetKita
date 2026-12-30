@@ -32,7 +32,7 @@
 ## Cara Install
 
 1. Klik tombol **Download APK** di atas atau buka halaman [Releases](https://github.com/indranutsirr/DompetKita/releases/latest).
-2. Unduh file **`app-release.apk`** pada bagian **Assets**.
+2. Unduh file **`DompetKita.apk`** pada bagian **Assets**.
 3. Buka file APK di HP Android kamu, lalu izinkan instalasi dari sumber tidak dikenal jika diminta.
 4. Selesai!
 
