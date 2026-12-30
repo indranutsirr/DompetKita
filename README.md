@@ -11,7 +11,7 @@
   </p>
 
   <a href="https://github.com/indranutsirr/DompetKita/releases/latest">
-    <strong>Unduh Versi Terbaru (v1.0.1)</strong>
+    <strong>Unduh Versi Terbaru (v1.0.3)</strong>
   </a>
 </div>
 
