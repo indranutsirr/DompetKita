@@ -10,8 +10,6 @@
     <img src="https://img.shields.io/badge/Cloud%20Sync-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
   </p>
 
-  <a href="https://github.com/indranutsirr/DompetKita/releases/latest">
-    <strong>Unduh Versi Terbaru (v1.1.0)</strong>
   </a>
 </div>
 
